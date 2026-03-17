@@ -1,0 +1,1409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>4 Seasons Care | Lawn, Snow &amp; Property Care — Arden Hills &amp; Shoreview, MN</title>
+<meta name="description" content="4 Seasons Care offers reliable lawn mowing, snow removal, and property maintenance in Arden Hills, Shoreview, and the North Metro Twin Cities. Get a free quote today.">
+
+<!-- item 51: Open Graph tags for Facebook/iMessage sharing -->
+<meta property="og:title" content="4 Seasons Care | Lawn &amp; Snow — Arden Hills &amp; Shoreview, MN">
+<meta property="og:description" content="Local lawn mowing, snow removal, and property care in the North Metro Twin Cities. Free quotes. Responds within 24 hours.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://4seasonscaremn.com">
+<meta property="og:image" content="https://4seasonscaremn.com/img/og-preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:site_name" content="4 Seasons Care">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="4 Seasons Care | Lawn &amp; Snow — Arden Hills &amp; Shoreview, MN">
+<meta name="twitter:description" content="Local lawn mowing, snow removal, and property care in the North Metro Twin Cities. Free quotes.">
+<meta name="twitter:image" content="https://4seasonscaremn.com/img/og-preview.jpg">
+
+<!-- item 48: LocalBusiness Schema.org markup -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "4 Seasons Care",
+  "description": "Local lawn mowing, snow removal, leaf cleanup, fertilizing, and property maintenance in Arden Hills and Shoreview, MN.",
+  "url": "https://4seasonscaremn.com",
+  "telephone": "+13132006083",
+  "email": "4seasonscaremn@gmail.com",
+  "foundingDate": "2020",
+  "areaServed": [
+    { "@type": "City", "name": "Arden Hills", "addressRegion": "MN" },
+    { "@type": "City", "name": "Shoreview", "addressRegion": "MN" }
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Arden Hills",
+    "addressRegion": "MN",
+    "addressCountry": "US"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 45.0747, "longitude": -93.1569 },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens": "07:00", "closes": "20:00"
+  },
+  "paymentAccepted": "Cash, Venmo, Zelle, Check",
+  "priceRange": "$$",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5.0", "reviewCount": "3", "bestRating": "5", "worstRating": "1"
+  },
+  "review": [
+    { "@type": "Review", "author": { "@type": "Person", "name": "Korey Thompson" }, "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "reviewBody": "Conscientious, pleasant, and fairly priced. They showed up when they said they would." },
+    { "@type": "Review", "author": { "@type": "Person", "name": "Michelle Olson" }, "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "reviewBody": "Excellent work, punctual and professional and work hard till each job is done." },
+    { "@type": "Review", "author": { "@type": "Person", "name": "Ann Whiting" }, "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "reviewBody": "Punctual, efficient and extremely hard workers. Super positive and friendly." }
+  ]
+}
+</script>
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ccircle cx=%2750%27 cy=%2750%27 r=%2748%27 fill=%27%230a0c10%27 stroke=%27%23cc4e0a%27 stroke-width=%273%27/%3E%3Ctext x=%2750%27 y=%2756%27 text-anchor=%27middle%27 font-size=%2214%27 font-family=%27serif%27 font-weight=%27900%27 fill=%27%23cc4e0a%27%3E4SC%3C/text%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --navy: #0a0c10;
+  --navy-light: #0e1116;
+  --navy-card: #12161e;
+  --orange: #b84208;
+  --orange-dark: #962f05;
+  --red: #b03020;
+  --gold: #c9a227;
+  --gold-light: #e8be45;
+  --white: #f2ede6;
+  --muted: #8a96aa;
+  --divider: #1e2228;
+  --success: #2d7a3a;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { background: var(--navy); color: var(--white); font-family: 'DM Sans', sans-serif; line-height: 1.6; overflow-x: hidden; }
+
+/* item 50: page loading state */
+#page-loader {
+  position: fixed; inset: 0; background: var(--navy); z-index: 9999;
+  display: flex; align-items: center; justify-content: center;
+  flex-direction: column; gap: 1rem;
+  transition: opacity 0.4s ease, visibility 0.4s ease;
+}
+#page-loader.hidden { opacity: 0; visibility: hidden; pointer-events: none; }
+.loader-brand { font-family: 'Playfair Display', serif; font-size: 1.4rem; font-weight: 700; color: var(--white); }
+.loader-brand span { color: var(--orange); }
+.loader-bar { width: 120px; height: 3px; background: var(--divider); overflow: hidden; }
+.loader-bar-fill { height: 100%; background: linear-gradient(90deg, var(--orange), var(--gold)); width: 0%; animation: loader-fill 1.5s ease forwards; }
+@keyframes loader-fill { 0%{width:0%} 60%{width:80%} 100%{width:100%} }
+.loader-text { font-size: 0.75rem; color: var(--muted); letter-spacing: 0.1em; text-transform: uppercase; }
+
+/* ANNOUNCE BAR */
+#announce-bar { background: #8a2f05; color: #fff; text-align: center; padding: 0.55rem 3rem; font-size: 0.82rem; font-weight: 600; letter-spacing: 0.07em; position: relative; }
+#announce-bar a { color: #ffd97a; text-decoration: underline; font-weight: 700; }
+#announce-bar a:hover { color: #fff; }
+.close-bar { position: absolute; right: 1rem; top: 50%; transform: translateY(-50%); background: none; border: none; color: #fff; font-size: 1.2rem; cursor: pointer; line-height: 1; padding: 0 0.3rem; }
+
+/* NAV */
+nav { position: sticky; top: 0; z-index: 100; background: #0a0c10; border-bottom: 1px solid var(--divider); padding: 0.9rem 2.5rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.nav-brand { display: flex; align-items: center; gap: 0.7rem; text-decoration: none; }
+.nav-brand-name { font-family: 'Playfair Display', serif; font-size: 1.15rem; font-weight: 700; color: var(--white); letter-spacing: 0.03em; }
+.nav-brand-name span { color: var(--orange); }
+.nav-links { display: flex; align-items: center; gap: 2rem; list-style: none; }
+.nav-links a { color: var(--muted); text-decoration: none; font-size: 0.82rem; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; transition: color 0.2s; }
+.nav-links a:hover { color: var(--orange); }
+.nav-phone { font-size: 0.85rem; font-weight: 600; color: var(--white); text-decoration: none; display: flex; align-items: center; gap: 0.4rem; }
+.nav-phone:hover { color: var(--orange); }
+.hamburger { display: none; background: none; border: none; color: var(--white); font-size: 1.5rem; cursor: pointer; padding: 0.25rem 0.5rem; z-index: 101; position: relative; }
+
+/* MOBILE MENU */
+.mobile-menu {
+  position: fixed; top: 0; left: 0; right: 0; bottom: 0;
+  background: var(--navy); z-index: 200;
+  flex-direction: column; align-items: center; justify-content: center; gap: 2rem;
+  display: flex; opacity: 0; pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+.mobile-menu.open { opacity: 1; pointer-events: auto; }
+.mobile-menu a { color: var(--white); text-decoration: none; font-family: 'Playfair Display', serif; font-size: 2rem; font-weight: 700; transition: color 0.2s; }
+.mobile-menu a:hover { color: var(--orange); }
+.mobile-close { position: absolute; top: 1.5rem; right: 1.5rem; background: none; border: none; color: var(--white); font-size: 2rem; cursor: pointer; }
+
+/* HERO */
+.hero-wrapper { min-height: 100vh; display: flex; align-items: center; box-sizing: border-box; }
+.hero { width: 100%; display: grid; grid-template-columns: 1fr 300px; align-items: center; padding: 4rem 2.5rem; max-width: 1300px; margin: 0 auto; gap: 3rem; box-sizing: border-box; }
+.hero-eyebrow { display: inline-flex; align-items: center; gap: 0.6rem; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--orange); margin-bottom: 1.2rem; }
+.hero-eyebrow::before { content: ''; display: block; width: 28px; height: 2px; background: var(--orange); }
+h1 { font-family: 'Playfair Display', serif; font-size: clamp(3rem, 6vw, 5.5rem); line-height: 1.05; font-weight: 900; margin-bottom: 1.2rem; }
+h1 em { color: var(--orange); font-style: normal; }
+.hero-sub { font-size: 1rem; color: var(--muted); max-width: 440px; margin-bottom: 2rem; line-height: 1.75; }
+.hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 3rem; }
+.btn-primary { background: var(--orange); color: #fff; padding: 0.85rem 2rem; font-family: 'DM Sans', sans-serif; font-weight: 600; font-size: 0.88rem; border: none; cursor: pointer; text-decoration: none; display: inline-block; letter-spacing: 0.06em; text-transform: uppercase; transition: background 0.2s, transform 0.15s; }
+.btn-primary:hover { background: var(--orange-dark); transform: translateY(-1px); }
+.btn-outline { border: 1px solid var(--divider); color: var(--white); padding: 0.85rem 2rem; font-family: 'DM Sans', sans-serif; font-weight: 500; font-size: 0.88rem; text-decoration: none; display: inline-block; letter-spacing: 0.06em; text-transform: uppercase; transition: border-color 0.2s, color 0.2s; }
+.btn-outline:hover { border-color: var(--orange); color: var(--orange); }
+/* item 30: text us button */
+.btn-text-us { background: transparent; color: var(--white); padding: 0.85rem 2rem; font-family: 'DM Sans', sans-serif; font-weight: 600; font-size: 0.88rem; border: 2px solid var(--gold); cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem; letter-spacing: 0.06em; text-transform: uppercase; transition: all 0.2s; white-space: nowrap; }
+.btn-text-us:hover { background: var(--gold); color: var(--navy); }
+.hero-stats { display: flex; gap: 2.5rem; padding-top: 2rem; border-top: 1px solid var(--divider); }
+.stat-num { font-family: 'Playfair Display', serif; font-size: 2.5rem; font-weight: 900; color: var(--orange); line-height: 1; }
+.stat-label { font-size: 0.75rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.08em; font-weight: 500; margin-top: 0.2rem; }
+
+/* HERO BADGE */
+.hero-right { display: flex; align-items: center; justify-content: center; width: 300px; height: 300px; flex-shrink: 0; }
+.badge-wrap { position: relative; width: 260px; height: 260px; flex-shrink: 0; }
+.badge-glow { position: absolute; inset: -20px; border-radius: 50%; background: radial-gradient(circle, rgba(232,98,26,0.18) 0%, transparent 70%); animation: pulse-glow 3s ease-in-out infinite; pointer-events: none; }
+@keyframes pulse-glow { 0%,100%{ opacity:0.6; transform:scale(1); } 50%{ opacity:1; transform:scale(1.05); } }
+.hero-badge-svg { width: 100%; height: 100%; animation: float 4s ease-in-out infinite; }
+@keyframes float { 0%,100%{ transform: translateY(0); } 50%{ transform: translateY(-12px); } }
+
+/* DIVIDER */
+.section-divider { width: 100%; height: 1px; background: var(--divider); }
+
+/* SECTION WRAPPER */
+.section-wrap { max-width: 1200px; margin: 0 auto; padding: 5.5rem 2.5rem; }
+.section-label { display: inline-flex; align-items: center; gap: 0.6rem; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--orange); margin-bottom: 0.6rem; }
+.section-label::before { content: ''; display: block; width: 24px; height: 2px; background: var(--orange); }
+h2 { font-family: 'Playfair Display', serif; font-size: clamp(2rem, 4vw, 3.2rem); font-weight: 900; letter-spacing: 0.01em; margin-bottom: 0.4rem; text-transform: uppercase; }
+.section-underline { width: 48px; height: 3px; background: var(--gold); margin-bottom: 0.8rem; }
+.section-sub { color: var(--muted); max-width: 500px; font-size: 0.95rem; margin-bottom: 3rem; }
+
+/* HOW IT WORKS */
+.how-grid { display: grid; grid-template-columns: 1fr auto 1fr auto 1fr; align-items: center; gap: 1rem; margin-top: 3rem; }
+.how-step { background: var(--navy-card); border: 1px solid var(--divider); padding: 2.5rem 2rem; text-align: center; position: relative; transition: border-color 0.2s; }
+.how-step:hover { border-color: var(--orange); }
+.how-num { font-family: 'Playfair Display', serif; font-size: 3.5rem; font-weight: 900; color: var(--orange); opacity: 0.2; line-height: 1; margin-bottom: 0.5rem; }
+.how-icon { font-size: 2.2rem; margin-bottom: 1rem; display: block; }
+.how-step h3 { font-family: 'Playfair Display', serif; font-size: 1.2rem; font-weight: 700; margin-bottom: 0.5rem; text-transform: uppercase; letter-spacing: 0.03em; }
+.how-step p { font-size: 0.85rem; color: var(--muted); line-height: 1.6; }
+.how-arrow { font-size: 2rem; color: var(--gold); opacity: 0.6; text-align: center; }
+
+/* SERVICES */
+.services-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; background: var(--divider); border: 1px solid var(--divider); }
+.service-card { background: var(--navy-card); padding: 2.5rem 2rem; position: relative; overflow: hidden; transition: background 0.2s; cursor: pointer; text-decoration: none; color: inherit; display: block; }
+.service-card::after { content: ''; position: absolute; bottom: 0; left: 0; width: 0; height: 3px; background: linear-gradient(90deg, var(--orange), var(--gold)); transition: width 0.35s; }
+.service-card:hover { background: #1a2235; }
+.service-card:hover::after { width: 100%; }
+.service-icon { font-size: 2.2rem; display: block; margin-bottom: 1rem; }
+@keyframes icon-bounce { 0%,100%{ transform: translateY(0); } 40%{ transform: translateY(-6px); } 70%{ transform: translateY(-3px); } }
+.service-card:hover .service-icon { animation: icon-bounce 0.5s ease; }
+.service-card h3 { font-family: 'Playfair Display', serif; font-size: 1.5rem; font-weight: 700; margin-bottom: 0.6rem; text-transform: uppercase; letter-spacing: 0.02em; }
+.service-card p { color: var(--muted); font-size: 0.88rem; line-height: 1.7; margin-bottom: 1.2rem; }
+.service-price { font-size: 0.82rem; font-weight: 700; color: var(--orange); letter-spacing: 0.08em; text-transform: uppercase; border-top: 1px solid var(--divider); padding-top: 1rem; }
+.tooltip-wrap { position: relative; }
+.tooltip { position: absolute; bottom: calc(100% + 10px); left: 0; background: var(--navy); border: 1px solid var(--orange); padding: 0.75rem 1rem; font-size: 0.8rem; color: var(--white); white-space: nowrap; opacity: 0; pointer-events: none; transition: opacity 0.2s; z-index: 10; box-shadow: 0 4px 20px rgba(0,0,0,0.4); }
+.tooltip::after { content: ''; position: absolute; top: 100%; left: 1.5rem; border: 6px solid transparent; border-top-color: var(--orange); }
+.service-card:hover .tooltip { opacity: 1; }
+
+/* WHY US */
+.why-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
+.why-card { background: var(--navy-card); border: 1px solid var(--divider); padding: 2rem 1.5rem; transition: border-color 0.2s, transform 0.2s; }
+.why-card:hover { border-color: var(--gold); transform: translateY(-3px); }
+.why-icon { font-size: 2rem; display: block; margin-bottom: 1rem; }
+.why-card h3 { font-family: 'Playfair Display', serif; font-size: 1.05rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em; margin-bottom: 0.5rem; color: var(--gold); }
+.why-card p { font-size: 0.85rem; color: var(--muted); line-height: 1.65; }
+
+/* item 29: CTA below Why Us */
+.why-cta { margin-top: 2.5rem; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap; padding: 2rem 2.5rem; background: var(--navy-card); border: 1px solid var(--divider); border-left: 3px solid var(--orange); }
+.why-cta-text { font-family: 'Playfair Display', serif; font-size: 1.15rem; font-weight: 700; color: var(--white); }
+.why-cta-sub { font-size: 0.82rem; color: var(--muted); margin-top: 0.2rem; }
+.why-cta-btns { display: flex; gap: 0.75rem; flex-wrap: wrap; align-items: center; }
+.btn-cta-large { background: var(--orange); color: #fff; padding: 0.9rem 2rem; font-family: 'DM Sans', sans-serif; font-weight: 700; font-size: 0.88rem; border: none; cursor: pointer; text-decoration: none; display: inline-block; letter-spacing: 0.06em; text-transform: uppercase; transition: background 0.2s, transform 0.15s; white-space: nowrap; }
+.btn-cta-large:hover { background: var(--orange-dark); transform: translateY(-1px); }
+
+/* ABOUT */
+.about-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center; }
+.about-badge { display: flex; align-items: center; justify-content: center; }
+.about-badge-inner { width: 280px; height: 280px; border: 2px solid var(--divider); border-radius: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.5rem; background: var(--navy-card); position: relative; }
+.about-badge-inner::before { content: ''; position: absolute; inset: -8px; border-radius: 50%; border: 1px solid var(--orange); opacity: 0.3; }
+.about-est { font-family: 'Playfair Display', serif; font-size: 1rem; color: var(--gold); font-style: italic; }
+.about-year { font-family: 'Playfair Display', serif; font-size: 3.5rem; font-weight: 900; color: var(--white); line-height: 1; }
+.about-name { font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); }
+.about-text h2 { margin-bottom: 0.4rem; }
+.about-text p { color: var(--muted); font-size: 0.95rem; line-height: 1.8; margin-bottom: 1rem; }
+.about-names { display: flex; gap: 1.5rem; margin-top: 1.5rem; }
+.about-person { font-family: 'Playfair Display', serif; font-size: 1.3rem; font-weight: 700; color: var(--white); }
+.about-person span { display: block; font-family: 'DM Sans', sans-serif; font-size: 0.75rem; color: var(--orange); font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; }
+
+/* TESTIMONIALS */
+/* item 27: rating panel */
+.rating-panel {
+  display: flex; align-items: center; gap: 1.5rem; margin-bottom: 1.5rem;
+  padding: 1.2rem 1.5rem; background: var(--navy-card); border: 1px solid var(--divider);
+  cursor: pointer; transition: border-color 0.2s; width: fit-content;
+  text-align: left; font-family: inherit;
+}
+.rating-panel:hover { border-color: var(--orange); }
+.rating-score { font-family: 'Playfair Display', serif; font-size: 2.8rem; font-weight: 900; color: var(--white); line-height: 1; }
+.rating-right { display: flex; flex-direction: column; gap: 0.3rem; }
+.rating-stars { color: var(--orange); font-size: 1.1rem; letter-spacing: 0.08em; }
+.rating-count { font-size: 0.78rem; color: var(--muted); font-weight: 500; }
+.rating-cta { font-size: 0.7rem; color: var(--orange); text-transform: uppercase; letter-spacing: 0.1em; font-weight: 600; }
+
+/* item 26: testimonials scroll with faded right edge */
+.testimonials-wrap { position: relative; }
+.testimonials-wrap::after {
+  content: ''; position: absolute; top: 0; right: 0; bottom: 1rem;
+  width: 80px; background: linear-gradient(to right, transparent, var(--navy));
+  pointer-events: none; z-index: 2;
+}
+.testimonials-scroll { display: flex; gap: 1.5rem; overflow-x: auto; padding-bottom: 1rem; scrollbar-width: thin; scrollbar-color: var(--orange) var(--navy-card); }
+.testimonials-scroll::-webkit-scrollbar { height: 4px; }
+.testimonials-scroll::-webkit-scrollbar-track { background: var(--navy-card); }
+.testimonials-scroll::-webkit-scrollbar-thumb { background: var(--orange); }
+.testimonial-card { background: var(--navy-card); border: 1px solid var(--divider); padding: 2rem; min-width: 340px; max-width: 340px; position: relative; flex-shrink: 0; transition: border-color 0.2s; }
+.testimonial-card:hover { border-color: var(--orange); }
+.t-quote { font-family: 'Playfair Display', serif; font-size: 4rem; color: var(--orange); line-height: 0.8; display: block; margin-bottom: 0.5rem; opacity: 0.5; }
+.t-stars { color: var(--orange); font-size: 1rem; letter-spacing: 0.1em; margin-bottom: 0.75rem; display: block; }
+.t-text { font-size: 0.9rem; color: var(--muted); line-height: 1.7; margin-bottom: 1.5rem; font-style: italic; }
+.t-author { font-weight: 600; font-size: 0.88rem; color: var(--white); }
+.t-city { font-size: 0.78rem; color: var(--muted); }
+
+/* item 28: payment methods row */
+.payment-row {
+  display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap;
+  margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--divider);
+}
+.payment-label { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin-right: 0.25rem; }
+.payment-badge { display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.35rem 0.85rem; font-size: 0.78rem; font-weight: 600; border: 1px solid var(--divider); color: var(--white); background: var(--navy-card); letter-spacing: 0.04em; }
+
+/* REVIEW BUTTON */
+.testimonials-actions { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; margin-top: 1.5rem; }
+.leave-review-btn { display: inline-flex; align-items: center; gap: 0.5rem; background: none; border: 1px solid var(--divider); color: var(--muted); padding: 0.65rem 1.4rem; font-family: 'DM Sans', sans-serif; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; cursor: pointer; transition: all 0.2s; }
+.leave-review-btn:hover { border-color: var(--orange); color: var(--orange); }
+
+/* item 31: referral nudge */
+.referral-nudge {
+  margin-top: 3rem; background: var(--navy-card);
+  border: 1px solid var(--divider); border-left: 3px solid var(--gold);
+  padding: 2rem 2.5rem; display: flex; align-items: center; gap: 2rem; flex-wrap: wrap;
+}
+.referral-icon { font-size: 2.5rem; flex-shrink: 0; }
+.referral-text { flex: 1; min-width: 200px; }
+.referral-text h3 { font-family: 'Playfair Display', serif; font-size: 1.15rem; font-weight: 700; color: var(--white); margin-bottom: 0.35rem; }
+.referral-text p { font-size: 0.85rem; color: var(--muted); line-height: 1.65; }
+.referral-text strong { color: var(--gold); }
+
+/* REVIEW MODAL */
+.modal-overlay { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.7); z-index: 300; align-items: center; justify-content: center; padding: 1.5rem; }
+.modal-overlay.open { display: flex; }
+.modal-box { background: var(--navy-card); border: 1px solid var(--divider); padding: 2rem; width: 100%; max-width: 520px; position: relative; max-height: 90vh; overflow-y: auto; }
+.modal-close { position: absolute; top: 1rem; right: 1rem; background: none; border: none; color: var(--muted); font-size: 1.5rem; cursor: pointer; line-height: 1; }
+.modal-close:hover { color: var(--white); }
+.modal-title { font-family: 'Playfair Display', serif; font-size: 1.4rem; font-weight: 700; margin-bottom: 0.3rem; }
+.modal-sub { font-size: 0.82rem; color: var(--muted); margin-bottom: 1.5rem; }
+
+/* FAQ */
+.faq-list { display: flex; flex-direction: column; gap: 0; border: 1px solid var(--divider); }
+.faq-item { border-bottom: 1px solid var(--divider); }
+.faq-item:last-child { border-bottom: none; }
+.faq-q { width: 100%; background: none; border: none; color: var(--white); padding: 1.4rem 1.8rem; text-align: left; font-family: 'DM Sans', sans-serif; font-size: 0.95rem; font-weight: 600; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 1rem; transition: background 0.2s; }
+.faq-q:hover { background: var(--navy-card); }
+.faq-q.open { background: var(--navy-card); color: var(--orange); }
+.faq-chevron { font-size: 1.2rem; transition: transform 0.25s; flex-shrink: 0; }
+.faq-q.open .faq-chevron { transform: rotate(180deg); }
+.faq-a { max-height: 0; overflow: hidden; transition: max-height 0.3s ease; }
+.faq-a.open { max-height: 200px; }
+.faq-a-inner { padding: 0 1.8rem 1.4rem; color: var(--muted); font-size: 0.88rem; line-height: 1.75; }
+
+/* GALLERY */
+.gallery-section-label { font-family: 'Playfair Display', serif; font-size: 1.2rem; font-weight: 700; color: var(--white); margin-bottom: 1rem; letter-spacing: 0.02em; border-left: 3px solid var(--orange); padding-left: 0.75rem; }
+.gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.75rem; }
+.gallery-card { position: relative; overflow: hidden; background: var(--navy-card); border: 1px solid var(--divider); transition: border-color 0.2s, transform 0.2s; }
+.gallery-card:hover { border-color: var(--orange); transform: translateY(-2px); }
+.gallery-card img { width: 100%; height: 220px; object-fit: cover; display: block; transition: transform 0.4s ease; }
+.gallery-card:hover img { transform: scale(1.04); }
+.gallery-caption { padding: 0.6rem 0.8rem; }
+.gallery-caption strong { display: block; font-size: 0.78rem; color: var(--white); font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; }
+
+/* item 38: before/after slider */
+.ba-wrap {
+  position: relative; overflow: hidden; cursor: col-resize; background: var(--navy-card);
+  border: 1px solid var(--divider); transition: border-color 0.2s; user-select: none;
+}
+.ba-wrap:hover { border-color: var(--orange); }
+.ba-before-img { display: block; width: 100%; }
+.ba-before-img img { width: 100%; height: 220px; object-fit: cover; display: block; pointer-events: none; }
+.ba-after-layer {
+  position: absolute; top: 0; left: 0; height: 100%; overflow: hidden;
+  width: 50%;
+}
+.ba-after-layer img { width: 100%; height: 220px; object-fit: cover; display: block; pointer-events: none; }
+/* The divider line is inside ba-after-layer so it clips with it */
+.ba-line {
+  position: absolute; top: 0; right: 0; bottom: 0; width: 3px; background: #fff; z-index: 3;
+}
+.ba-handle-circle {
+  position: absolute; top: 50%; right: -20px; transform: translateY(-50%);
+  width: 40px; height: 40px; border-radius: 50%; background: #fff;
+  display: flex; align-items: center; justify-content: center; z-index: 4;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.5); font-size: 0.8rem; color: var(--navy); font-weight: 900;
+  pointer-events: none; letter-spacing: -2px;
+}
+.ba-label-before, .ba-label-after {
+  position: absolute; bottom: 8px; font-size: 0.65rem; font-weight: 700;
+  letter-spacing: 0.1em; text-transform: uppercase; padding: 0.25rem 0.6rem;
+  background: rgba(0,0,0,0.65); z-index: 5; pointer-events: none;
+}
+.ba-label-before { left: 8px; color: var(--muted); }
+.ba-label-after { right: 8px; color: var(--orange); }
+.gallery-caption-ba { padding: 0.6rem 0.8rem; }
+.gallery-caption-ba strong { display: block; font-size: 0.78rem; color: var(--white); font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; }
+.ba-hint { font-size: 0.68rem; color: var(--muted); margin-top: 0.15rem; }
+
+/* CONTACT */
+.contact-inner { display: grid; grid-template-columns: 1fr 1.4fr; gap: 5rem; align-items: start; }
+.contact-info h2 { margin-bottom: 0.4rem; }
+.contact-info .section-sub { margin-bottom: 2rem; }
+.contact-detail { display: flex; align-items: flex-start; gap: 1rem; margin-bottom: 1.2rem; padding: 1.2rem; background: var(--navy-card); border: 1px solid var(--divider); }
+.contact-detail-icon { font-size: 1.4rem; flex-shrink: 0; margin-top: 0.1rem; }
+.contact-detail strong { display: block; font-size: 0.9rem; color: var(--white); margin-bottom: 0.2rem; }
+.contact-detail p { font-size: 0.82rem; color: var(--muted); }
+.contact-detail a { color: var(--orange); text-decoration: none; }
+.contact-detail a:hover { text-decoration: underline; }
+.free-quote-badge { display: inline-flex; align-items: center; gap: 0.5rem; background: var(--gold); color: var(--navy); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.4rem 1rem; margin-bottom: 1.5rem; }
+
+/* FORM */
+.contact-form { display: flex; flex-direction: column; gap: 1rem; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.form-group { display: flex; flex-direction: column; gap: 0.35rem; }
+.form-group label { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+.form-group label .req { color: var(--orange); }
+.form-group input, .form-group select, .form-group textarea {
+  background: var(--navy-card); border: 1px solid var(--divider); color: var(--white);
+  padding: 0.8rem 1rem; font-family: 'DM Sans', sans-serif; font-size: 0.9rem;
+  outline: none; transition: border-color 0.2s, box-shadow 0.2s; width: 100%;
+}
+.form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+  border-color: var(--orange); box-shadow: 0 0 0 3px rgba(184,66,8,0.15);
+}
+.form-group input.invalid, .form-group select.invalid, .form-group textarea.invalid { border-color: var(--red); }
+.form-group select option { background: var(--navy-card); }
+.form-group textarea { resize: vertical; min-height: 110px; }
+.form-error-top { display: none; background: rgba(176,48,32,0.15); border: 1px solid var(--red); padding: 0.8rem 1rem; font-size: 0.82rem; color: #ff8070; margin-bottom: 0.5rem; }
+.form-error-top.active { display: block; }
+
+/* SIZE PICKER */
+.size-picker { display: none; }
+.size-picker.active { display: block; }
+.size-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.5rem; margin-top: 0.4rem; }
+.size-btn { background: var(--navy-card); border: 1px solid var(--divider); color: var(--muted); padding: 0.6rem 0.4rem; font-size: 0.75rem; font-weight: 600; cursor: pointer; text-align: center; transition: all 0.2s; text-transform: uppercase; letter-spacing: 0.05em; }
+.size-btn:hover { border-color: var(--orange); color: var(--white); }
+.size-btn.selected { background: var(--orange); border-color: var(--orange); color: #fff; }
+.size-label { font-size: 0.65rem; color: var(--muted); display: block; margin-top: 0.2rem; font-weight: 400; text-transform: none; letter-spacing: 0; }
+
+/* SNOW TIER */
+.snow-tier { display: none; }
+.snow-tier.active { display: block; }
+.tier-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.5rem; margin-top: 0.4rem; }
+.tier-btn { background: var(--navy-card); border: 1px solid var(--divider); color: var(--muted); padding: 0.6rem 0.3rem; font-size: 0.72rem; font-weight: 600; cursor: pointer; text-align: center; transition: all 0.2s; }
+.tier-btn:hover { border-color: var(--orange); color: var(--white); }
+.tier-btn.selected { background: var(--orange); border-color: var(--orange); color: #fff; }
+
+/* ADD-ONS */
+.addons-section { display: none; }
+.addons-section.active { display: block; }
+.addons-title { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin-bottom: 0.6rem; }
+.addon-item { display: flex; align-items: center; justify-content: space-between; padding: 0.6rem 0.8rem; background: var(--navy-card); border: 1px solid var(--divider); margin-bottom: 0.4rem; cursor: pointer; transition: border-color 0.2s; }
+.addon-item:hover { border-color: var(--orange); }
+.addon-item.checked { border-color: var(--orange); background: rgba(184,66,8,0.08); }
+.addon-left { display: flex; align-items: center; gap: 0.6rem; }
+.addon-cb { width: 16px; height: 16px; border: 1px solid var(--muted); display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 0.7rem; color: transparent; transition: all 0.15s; }
+.addon-item.checked .addon-cb { background: var(--orange); border-color: var(--orange); color: #fff; }
+.addon-name { font-size: 0.85rem; color: var(--white); }
+.addon-price { font-size: 0.78rem; color: var(--orange); font-weight: 600; }
+
+/* ESTIMATE BOX */
+.estimate-box { background: var(--navy-card); border: 1px solid var(--gold); padding: 1rem 1.2rem; display: none; }
+.estimate-box.active { display: block; }
+.estimate-label { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); font-weight: 600; margin-bottom: 0.3rem; }
+.estimate-range { font-family: 'Playfair Display', serif; font-size: 1.8rem; font-weight: 900; color: var(--gold); }
+.estimate-note { font-size: 0.72rem; color: var(--muted); margin-top: 0.2rem; }
+
+/* SUCCESS */
+.success-msg { display: none; background: var(--success); border: 1px solid #3a9a4a; padding: 1.5rem; text-align: center; }
+.success-msg.active { display: block; }
+.success-msg h3 { font-family: 'Playfair Display', serif; font-size: 1.3rem; margin-bottom: 0.4rem; }
+.success-msg p { font-size: 0.85rem; color: rgba(255,255,255,0.8); }
+
+/* FOOTER */
+footer { background: var(--navy-light); border-top: 1px solid var(--divider); padding: 2rem 2.5rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; max-width: 100%; }
+.footer-brand { font-family: 'Playfair Display', serif; font-size: 1.1rem; font-weight: 700; }
+.footer-brand span { color: var(--orange); }
+.footer-links { display: flex; gap: 1.5rem; }
+.footer-links a { font-size: 0.82rem; color: var(--muted); text-decoration: none; transition: color 0.2s; }
+.footer-links a:hover { color: var(--orange); text-decoration: underline; }
+.footer-phone a { font-size: 0.85rem; color: var(--muted); text-decoration: none; }
+.footer-phone a:hover { color: var(--orange); }
+
+/* FLOATING BUTTONS */
+.floating-contact { position: fixed; bottom: 2rem; right: 2rem; z-index: 90; background: var(--orange); color: #fff; padding: 0.85rem 1.4rem; font-size: 0.82rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none; box-shadow: 0 4px 20px rgba(184,66,8,0.4); transition: background 0.2s, transform 0.15s; }
+.floating-contact:hover { background: var(--orange-dark); transform: translateY(-2px); }
+.back-to-top { position: fixed; bottom: 2rem; left: 2rem; z-index: 90; background: var(--navy); border: 2px solid var(--orange); color: var(--white); padding: 0.6rem 1rem; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; cursor: pointer; display: none; align-items: center; gap: 0.4rem; transition: all 0.2s; }
+.back-to-top:hover { background: var(--navy-card); border-color: var(--white); }
+.back-to-top.visible { display: flex; }
+
+/* FADE IN */
+.fade-in { opacity: 0; transform: translateY(20px); transition: opacity 0.55s ease, transform 0.55s ease; }
+.fade-in.visible { opacity: 1; transform: translateY(0); }
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .hero-wrapper { min-height: unset; padding: 2rem 0; }
+  .hero { grid-template-columns: 1fr; padding: 2rem 1.5rem; gap: 1.5rem; }
+  .hero-right { display: none; }
+  .how-grid { grid-template-columns: 1fr; }
+  .how-arrow { transform: rotate(90deg); }
+  .services-grid { grid-template-columns: 1fr !important; }
+  .why-grid { grid-template-columns: 1fr 1fr; }
+  .why-cta { flex-direction: column; }
+  .about-inner { grid-template-columns: 1fr; }
+  .about-badge { display: none; }
+  .contact-inner { grid-template-columns: 1fr; gap: 3rem; }
+  .form-row { grid-template-columns: 1fr; }
+  .gallery-grid { grid-template-columns: 1fr 1fr; }
+  nav { padding: 0.9rem 1.5rem; }
+  .nav-links { display: none; }
+  .nav-phone { display: none; }
+  .hamburger { display: block; }
+  .section-wrap { padding: 4rem 1.5rem; }
+  footer { flex-direction: column; text-align: center; }
+  .footer-links { flex-wrap: wrap; justify-content: center; }
+  .tooltip { position: static; opacity: 1; pointer-events: auto; border: none; background: transparent; padding: 0.3rem 0; font-size: 0.75rem; color: var(--muted); white-space: normal; box-shadow: none; margin-top: 0.3rem; }
+  .tooltip::after { display: none; }
+  .floating-contact { padding: 0.5rem 0.85rem; font-size: 0.68rem; bottom: 1rem; right: 1rem; letter-spacing: 0.04em; }
+  .back-to-top { bottom: 1rem; left: 1rem; padding: 0.5rem 0.75rem; font-size: 0.65rem; }
+  .referral-nudge { flex-direction: column; gap: 1rem; }
+  .rating-panel { width: 100%; }
+}
+@media (max-width: 500px) {
+  .why-grid { grid-template-columns: 1fr; }
+  .size-grid { grid-template-columns: repeat(2, 1fr); }
+  .tier-grid { grid-template-columns: repeat(2, 1fr); }
+  .gallery-grid { grid-template-columns: 1fr; }
+  .hero-stats { gap: 1.5rem; }
+  .payment-row { gap: 0.5rem; }
+  .why-cta-btns { flex-direction: column; width: 100%; }
+  .btn-cta-large, .btn-text-us { width: 100%; justify-content: center; text-align: center; }
+}
+</style>
+</head>
+<body>
+
+<!-- item 50: page loading overlay for slow connections -->
+<div id="page-loader" aria-hidden="true">
+  <div class="loader-brand">4 <span>Seasons</span> Care</div>
+  <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+  <div class="loader-text">Loading…</div>
+</div>
+
+<script>if (history.scrollRestoration) history.scrollRestoration = 'manual';</script>
+
+<!-- ANNOUNCE BAR -->
+<div id="announce-bar">
+  🌱 <a href="#contact">Spring mowing spots are filling up fast — grab yours now →</a>
+  <button class="close-bar" id="close-bar-btn" aria-label="Close announcement">×</button>
+</div>
+
+<!-- NAV -->
+<nav aria-label="Main navigation">
+  <a href="#" class="nav-brand" aria-label="4 Seasons Care - Home">
+    <span class="nav-brand-name">4 <span>Seasons</span> Care</span>
+  </a>
+  <ul class="nav-links" role="list">
+    <li><a href="#how">How It Works</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#about">About Us</a></li>
+    <li><a href="#testimonials">Reviews</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a href="#contact" style="color:var(--orange);font-weight:700;">Get a Quote</a></li>
+  </ul>
+  <a href="tel:3132006083" class="nav-phone" aria-label="Call us">📞 313-200-6083</a>
+  <button class="hamburger" id="hamburger-btn" aria-label="Open menu" aria-expanded="false">☰</button>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Navigation menu">
+  <button class="mobile-close" id="mobile-close-btn" aria-label="Close menu">×</button>
+  <a href="#how" class="mobile-nav-link">How It Works</a>
+  <a href="#services" class="mobile-nav-link">Services</a>
+  <a href="#about" class="mobile-nav-link">About Us</a>
+  <a href="#testimonials" class="mobile-nav-link">Reviews</a>
+  <a href="#faq" class="mobile-nav-link">FAQ</a>
+  <a href="#contact" class="mobile-nav-link" style="color:var(--orange);">Get a Quote</a>
+</div>
+
+<!-- HERO -->
+<div class="hero-wrapper">
+<div class="hero">
+  <div class="hero-text fade-in">
+    <div class="hero-eyebrow">Arden Hills &amp; Shoreview, MN</div>
+    <h1>Local.<br><em>Reliable.</em><br>Done Right.</h1>
+    <p class="hero-sub">We started with just shovels and a truck. Now we handle lawns, snow, and everything in between — for the neighbors who need it done right and don't want to worry about it. Spring spots are limited, so don't wait.</p>
+    <div class="hero-actions">
+      <a href="#contact" class="btn-primary" aria-label="Get a free quote">Get a Free Quote</a>
+      <!-- item 30: Text us now — opens iMessage on mobile -->
+      <a href="sms:3132006083&body=Hi%2C%20I%27m%20interested%20in%20a%20quote%20from%204%20Seasons%20Care!" class="btn-text-us" aria-label="Text us now">💬 Text Us Now</a>
+    </div>
+    <div class="hero-stats">
+      <div>
+        <div class="stat-num">4+</div>
+        <div class="stat-label">Years Serving<br>the Area</div>
+      </div>
+      <div>
+        <div class="stat-num">Est.<br>2020</div>
+        <div class="stat-label">Trusted Since<br>Day One</div>
+      </div>
+      <div>
+        <div class="stat-num">24hr</div>
+        <div class="stat-label">Response<br>Guarantee</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-right fade-in" style="transition-delay:0.2s" aria-hidden="true">
+    <div class="badge-wrap">
+      <div class="badge-glow"></div>
+      <svg class="hero-badge-svg" viewBox="0 0 260 260" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="130" cy="130" r="125" fill="#12161e" stroke="#b84208" stroke-width="3"/>
+        <circle cx="130" cy="130" r="110" fill="none" stroke="#c9a227" stroke-width="1" stroke-dasharray="4 6"/>
+        <text x="130" y="100" text-anchor="middle" font-family="serif" font-size="13" font-weight="700" fill="#8a96aa" letter-spacing="4">ESTABLISHED</text>
+        <text x="130" y="148" text-anchor="middle" font-family="serif" font-size="52" font-weight="900" fill="#f2ede6">4SC</text>
+        <text x="130" y="178" text-anchor="middle" font-family="serif" font-size="11" font-weight="600" fill="#b84208" letter-spacing="3">SINCE 2020</text>
+        <text x="130" y="205" text-anchor="middle" font-family="serif" font-size="9" fill="#8a96aa" letter-spacing="2">ARDEN HILLS · SHOREVIEW</text>
+      </svg>
+    </div>
+  </div>
+</div>
+</div>
+
+<div class="section-divider"></div>
+
+<!-- HOW IT WORKS -->
+<section id="how" aria-labelledby="how-heading">
+<div class="section-wrap">
+  <div class="section-label">The Process</div>
+  <h2 id="how-heading">How It Works</h2>
+  <div class="section-underline"></div>
+  <p class="section-sub">No complicated contracts. No surprises. Just solid work from people who show up.</p>
+  <div class="how-grid">
+    <div class="how-step fade-in">
+      <div class="how-num">01</div>
+      <span class="how-icon">📋</span>
+      <h3>Get a Quote</h3>
+      <p>Fill out the form below or text us. We'll get back to you within 24 hours with a price — no pressure.</p>
+    </div>
+    <div class="how-arrow" aria-hidden="true">→</div>
+    <div class="how-step fade-in" style="transition-delay:0.1s">
+      <div class="how-num">02</div>
+      <span class="how-icon">📅</span>
+      <h3>Pick a Schedule</h3>
+      <p>We'll set you up on a regular schedule that works for you — weekly, bi-weekly, or one-time jobs.</p>
+    </div>
+    <div class="how-arrow" aria-hidden="true">→</div>
+    <div class="how-step fade-in" style="transition-delay:0.2s">
+      <div class="how-num">03</div>
+      <span class="how-icon">✅</span>
+      <h3>Sit Back</h3>
+      <p>We show up, we do the work, and we leave it looking great. You don't have to lift a finger.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- SERVICES — item 49: UTM tracking per service card -->
+<section id="services" aria-labelledby="services-heading">
+<div class="section-wrap">
+  <div class="section-label">What We Offer</div>
+  <h2 id="services-heading">Our Services</h2>
+  <div class="section-underline"></div>
+  <p class="section-sub">From spring cleanup to winter snow — we've got your property covered year-round.</p>
+  <div class="services-grid">
+
+    <a class="service-card fade-in" href="#contact" onclick="selectServiceAndScroll('mowing',event)" data-utm-campaign="mowing">
+      <span class="service-icon">🌿</span>
+      <h3>Lawn Mowing</h3>
+      <p>Weekly or bi-weekly cuts, edging, and cleanup. We treat your lawn like it's our own — sharp lines, clean edges, no mess left behind.</p>
+      <div class="service-price">
+        Starting at $45–75/visit
+        <span style="display:block;font-size:0.7rem;color:var(--muted);font-weight:400;margin-top:0.2rem;">XL lots quoted separately</span>
+      </div>
+    </a>
+
+    <a class="service-card fade-in" style="transition-delay:0.05s" href="#contact" onclick="selectServiceAndScroll('leaf-cleanup',event)" data-utm-campaign="leaf_cleanup">
+      <span class="service-icon">🍂</span>
+      <h3>Leaf Cleanup</h3>
+      <p>Fall cleanup done right — we clear every corner so you're not raking until Thanksgiving.</p>
+      <div class="tooltip-wrap">
+        <div class="service-price">Quoted by yard size</div>
+        <div class="tooltip">Price depends on yard size &amp; leaf volume</div>
+      </div>
+    </a>
+
+    <a class="service-card fade-in" style="transition-delay:0.1s" href="#contact" onclick="selectServiceAndScroll('spring-fall-cleanup',event)" data-utm-campaign="spring_fall_cleanup">
+      <span class="service-icon">🧹</span>
+      <h3>Spring &amp; Fall Cleanup</h3>
+      <p>Debris removal, bed cleanup, and getting your property ready for the season. A fresh start, twice a year.</p>
+      <div class="service-price">Quoted by yard size</div>
+    </a>
+
+    <a class="service-card fade-in" style="transition-delay:0.15s" href="#contact" onclick="selectServiceAndScroll('fertilizing',event)" data-utm-campaign="fertilizing">
+      <span class="service-icon">🌱</span>
+      <h3>Fertilizing</h3>
+      <p>Keep your lawn thick and green all season. We apply quality fertilizer on your schedule so you get results without the guesswork.</p>
+      <div class="service-price">Ask for spring pricing</div>
+    </a>
+
+    <a class="service-card fade-in" style="transition-delay:0.2s" href="#contact" onclick="selectServiceAndScroll('odd-jobs',event)" data-utm-campaign="odd_jobs">
+      <span class="service-icon">🔧</span>
+      <h3>Odd Jobs</h3>
+      <p>Need something done but don't know who to call? Hauling, cleanup, mulching, or just general property work — we'll handle it.</p>
+      <div class="service-price">Quoted per job</div>
+    </a>
+
+    <a class="service-card fade-in" style="transition-delay:0.25s" href="#contact" onclick="selectServiceAndScroll('snow-removal',event)" data-utm-campaign="snow_removal">
+      <span class="service-icon">❄️</span>
+      <h3>Snow Removal</h3>
+      <p>Where it all started. Driveways and walkways cleared after every storm — before you need to leave. Reliable all winter long.</p>
+      <div class="service-price">Seasonal &amp; per-visit pricing available</div>
+    </a>
+
+  </div>
+</div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- WHY US -->
+<section id="why" aria-labelledby="why-heading">
+<div class="section-wrap">
+  <div class="section-label">Why Choose Us</div>
+  <h2 id="why-heading">What Makes Us Different</h2>
+  <div class="section-underline"></div>
+  <div class="why-grid">
+    <div class="why-card fade-in">
+      <span class="why-icon">📱</span>
+      <h3>We Actually Respond</h3>
+      <p>Text or call us and you'll hear back within 24 hours. We handle all communication same-day so nothing falls through the cracks.</p>
+    </div>
+    <div class="why-card fade-in" style="transition-delay:0.05s">
+      <span class="why-icon">🤝</span>
+      <h3>We Know Our Clients</h3>
+      <p>Most of our clients are neighbors — people we see in the community. We don't treat it like a transaction, we treat it like a relationship.</p>
+    </div>
+    <div class="why-card fade-in" style="transition-delay:0.1s">
+      <span class="why-icon">✅</span>
+      <h3>Satisfaction Guaranteed</h3>
+      <p>If the work isn't right, we come back and fix it. No arguments, no excuses. We stand behind everything we do.</p>
+    </div>
+    <div class="why-card fade-in" style="transition-delay:0.15s">
+      <span class="why-icon">📍</span>
+      <h3>Local &amp; Invested</h3>
+      <p>We live here. This isn't a franchise or a corp with a hotline. It's two guys who care about the neighborhood they grew up in.</p>
+    </div>
+  </div>
+
+  <!-- item 29: "Get your free quote" CTA below Why Us cards -->
+  <div class="why-cta fade-in">
+    <div>
+      <div class="why-cta-text">Ready to get started?</div>
+      <div class="why-cta-sub">Free quotes. No obligation. Response within 24 hours.</div>
+    </div>
+    <div class="why-cta-btns">
+      <a href="#contact" class="btn-cta-large">Get Your Free Quote →</a>
+      <a href="sms:3132006083&body=Hi%2C%20I%27d%20like%20a%20quote%20from%204%20Seasons%20Care!" class="btn-text-us" aria-label="Text us now">💬 Text Us Now</a>
+    </div>
+  </div>
+</div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- ABOUT -->
+<section id="about" aria-labelledby="about-heading">
+<div class="section-wrap">
+  <div class="about-inner">
+    <div class="about-badge" aria-hidden="true">
+      <div class="about-badge-inner">
+        <span class="about-est">Est.</span>
+        <span class="about-year">2020</span>
+        <span class="about-name">4 Seasons Care</span>
+      </div>
+    </div>
+    <div class="about-text">
+      <div class="section-label">Our Story</div>
+      <h2 id="about-heading">Started With Shovels</h2>
+      <div class="section-underline"></div>
+      <p>In the winter of 2020, Jude and Caleb wanted to make some money and help people out. So they grabbed shovels and started clearing driveways. No website, no logo — just showing up and working hard.</p>
+      <p>Clients loved it. Word spread. By the time spring hit, people started asking if we did lawns too. So we said yes, figured it out, and never looked back. Over time we added leaf cleanups, fertilizing, odd jobs — whatever the neighbors needed.</p>
+      <p>We're still the same two guys. We still show up, we still work hard, and we still genuinely care about the people we work for. That part hasn't changed.</p>
+      <div class="about-names">
+        <div class="about-person">Jude<span>Co-Founder</span></div>
+        <div class="about-person">Caleb<span>Co-Founder</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials" aria-labelledby="testimonials-heading">
+<div class="section-wrap">
+  <div class="section-label">Reviews</div>
+  <h2 id="testimonials-heading">What Clients Say</h2>
+  <div class="section-underline"></div>
+  <p class="section-sub">Real words from real neighbors. No scripts, no staging.</p>
+
+  <!-- item 27: 5.0 rating panel, clicks to scroll to cards -->
+  <button class="rating-panel" onclick="document.getElementById('testimonials-scroll').scrollIntoView({behavior:'smooth',block:'nearest'})" aria-label="5.0 out of 5 stars — 3 verified reviews. Click to read.">
+    <div class="rating-score">5.0</div>
+    <div class="rating-right">
+      <div class="rating-stars" aria-hidden="true">★★★★★</div>
+      <div class="rating-count">3 verified reviews</div>
+      <div class="rating-cta">Read reviews ↓</div>
+    </div>
+  </button>
+
+  <!-- item 26: faded right edge scroll hint -->
+  <div class="testimonials-wrap">
+    <div class="testimonials-scroll" id="testimonials-scroll" role="list">
+      <div class="testimonial-card" role="listitem">
+        <span class="t-quote">"</span>
+        <span class="t-stars" aria-label="5 stars">★★★★★</span>
+        <p class="t-text">I used 4 Seasons Care last winter for snow removal and found them conscientious, pleasant, and fairly priced. They showed up when they said they would and got the job done! This summer I called them about garden projects — they showed up quickly and finished prep of beds for winter. They're fun, easy to work with and they do their job well. Honestly, they're good!</p>
+        <div class="t-author">Korey Thompson</div>
+        <div class="t-city">Arden Hills, MN</div>
+      </div>
+      <div class="testimonial-card" role="listitem">
+        <span class="t-quote">"</span>
+        <span class="t-stars" aria-label="5 stars">★★★★★</span>
+        <p class="t-text">I have hired Caleb and Jude numerous times in the last few years for snow removal and yard work. They do excellent work, are punctual and professional and work hard till each job is done. I highly recommend them and will continue to hire them for all my outside yard needs.</p>
+        <div class="t-author">Michelle Olson</div>
+        <div class="t-city">Arden Hills, MN</div>
+      </div>
+      <div class="testimonial-card" role="listitem">
+        <span class="t-quote">"</span>
+        <span class="t-stars" aria-label="5 stars">★★★★★</span>
+        <p class="t-text">Caleb and Jude are the best! I hired them for the first time today. They are punctual, efficient and extremely hard workers. They are also both super positive and friendly. I admire how they have created this business. I highly recommend these guys — will hire them again for sure!</p>
+        <div class="t-author">Ann Whiting</div>
+        <div class="t-city">Arden Hills, MN</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- item 28: payment methods row -->
+  <div class="payment-row">
+    <span class="payment-label">We Accept:</span>
+    <span class="payment-badge">💵 Cash</span>
+    <span class="payment-badge">📲 Venmo</span>
+    <span class="payment-badge">⚡ Zelle</span>
+    <span class="payment-badge">📝 Check</span>
+  </div>
+
+  <div class="testimonials-actions">
+    <button class="leave-review-btn" onclick="document.getElementById('review-modal').classList.add('open')" aria-haspopup="dialog">⭐ Leave a Review</button>
+  </div>
+
+  <!-- item 31: referral nudge -->
+  <div class="referral-nudge fade-in">
+    <div class="referral-icon">🏡</div>
+    <div class="referral-text">
+      <h3>Know a neighbor who could use us?</h3>
+      <p>We built this business on word-of-mouth. If you've been happy with our work, passing our name along means the world to us. <strong>Share our number: 313-200-6083</strong></p>
+    </div>
+    <a href="sms:&body=Hey%21%20I%20use%204%20Seasons%20Care%20for%20lawn%20and%20snow%20in%20Arden%20Hills%20%2F%20Shoreview%20%E2%80%94%20highly%20recommend.%20Call%20or%20text%3A%20313-200-6083%20or%20visit%20https%3A%2F%2F4seasonscaremn.com" class="btn-text-us" style="flex-shrink:0;" aria-label="Share with a neighbor via text">Share →</a>
+  </div>
+</div>
+</section>
+
+<!-- REVIEW MODAL -->
+<div class="modal-overlay" id="review-modal" role="dialog" aria-modal="true" aria-labelledby="review-modal-title" onclick="if(event.target===this)closeReviewModal()">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeReviewModal()" aria-label="Close review form">×</button>
+    <div class="modal-title" id="review-modal-title">Leave a Review</div>
+    <div class="modal-sub">Helped by 4 Seasons Care? We'd really appreciate hearing about it.</div>
+    <div class="contact-form" id="review-form">
+      <div class="form-error-top" id="review-error"></div>
+      <div class="form-group">
+        <label for="review-name">Your Name <span class="req">*</span></label>
+        <input type="text" id="review-name" placeholder="First name is fine" autocomplete="name">
+      </div>
+      <div class="form-group">
+        <label for="review-stars">Rating <span class="req">*</span></label>
+        <select id="review-stars">
+          <option value="">Select a rating</option>
+          <option value="5">⭐⭐⭐⭐⭐ — 5 stars</option>
+          <option value="4">⭐⭐⭐⭐ — 4 stars</option>
+          <option value="3">⭐⭐⭐ — 3 stars</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="review-text">Your Review <span class="req">*</span></label>
+        <textarea id="review-text" placeholder="What did we do for you? What did you think?" style="min-height:90px;"></textarea>
+      </div>
+      <button class="btn-primary" id="review-submit-btn" onclick="submitReview()" style="width:100%;">Submit Review</button>
+    </div>
+    <div class="success-msg" id="review-success">
+      <h3>Thanks so much! 🙏</h3>
+      <p>Your review means a lot to us.</p>
+    </div>
+  </div>
+</div>
+
+<div class="section-divider"></div>
+
+<!-- FAQ -->
+<section id="faq" aria-labelledby="faq-heading">
+<div class="section-wrap">
+  <div class="section-label">Questions</div>
+  <h2 id="faq-heading">FAQ</h2>
+  <div class="section-underline"></div>
+  <div class="faq-list" role="list">
+    <div class="faq-item" role="listitem">
+      <button class="faq-q" onclick="toggleFaq(this)" aria-expanded="false">
+        How do I pay? <span class="faq-chevron" aria-hidden="true">▾</span>
+      </button>
+      <div class="faq-a" role="region">
+        <div class="faq-a-inner">We accept Cash, Venmo, Zelle, and Check. Whatever's easiest for you.</div>
+      </div>
+    </div>
+    <div class="faq-item" role="listitem">
+      <button class="faq-q" onclick="toggleFaq(this)" aria-expanded="false">
+        Do you require a contract? <span class="faq-chevron" aria-hidden="true">▾</span>
+      </button>
+      <div class="faq-a" role="region">
+        <div class="faq-a-inner">No contracts required. We work on trust — if you're happy, we keep coming back. If not, you can cancel anytime.</div>
+      </div>
+    </div>
+    <div class="faq-item" role="listitem">
+      <button class="faq-q" onclick="toggleFaq(this)" aria-expanded="false">
+        What areas do you serve? <span class="faq-chevron" aria-hidden="true">▾</span>
+      </button>
+      <div class="faq-a" role="region">
+        <div class="faq-a-inner">We primarily serve Arden Hills and Shoreview in the North Metro Twin Cities. Text us your address and we'll let you know if we cover your area.</div>
+      </div>
+    </div>
+    <div class="faq-item" role="listitem">
+      <button class="faq-q" onclick="toggleFaq(this)" aria-expanded="false">
+        How fast will you get back to me? <span class="faq-chevron" aria-hidden="true">▾</span>
+      </button>
+      <div class="faq-a" role="region">
+        <div class="faq-a-inner">Within 24 hours — usually much faster. Jude handles all incoming messages personally and stays on top of it.</div>
+      </div>
+    </div>
+    <div class="faq-item" role="listitem">
+      <button class="faq-q" onclick="toggleFaq(this)" aria-expanded="false">
+        Do you offer one-time services? <span class="faq-chevron" aria-hidden="true">▾</span>
+      </button>
+      <div class="faq-a" role="region">
+        <div class="faq-a-inner">Absolutely. We do plenty of one-time jobs — spring cleanups, leaf haul-outs, odd jobs. No obligation to sign up for recurring service.</div>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- OUR WORK — item 38: before/after sliders; items 42/43: captions -->
+<section id="gallery" aria-labelledby="gallery-heading">
+<div class="section-wrap">
+  <div class="section-label">Portfolio</div>
+  <h2 id="gallery-heading">Our Work</h2>
+  <div class="section-underline"></div>
+  <p class="section-sub">Drag the slider to see before and after — this is what we show up and actually do.</p>
+
+  <!-- Lawn Mowing — item 42: split Arden Hills / Shoreview -->
+  <div class="gallery-section-label">Lawn Mowing</div>
+  <div class="gallery-grid" style="margin-bottom:2rem;">
+
+    <!-- item 38: before/after slider — mowing Arden Hills -->
+    <div class="ba-wrap" id="ba-1" aria-label="Before and after: Lawn Mowing in Arden Hills. Drag slider to compare.">
+      <div class="ba-before-img">
+        <img src="img/mowing-arden-hills-1-before.jpg" alt="Before: Overgrown lawn, Arden Hills" loading="lazy">
+      </div>
+      <div class="ba-after-layer" id="ba-1-after">
+        <img src="img/mowing-arden-hills-1.jpg" alt="After: Clean mowed lawn, Arden Hills" loading="lazy">
+        <div class="ba-line"></div>
+        <div class="ba-handle-circle">◀▶</div>
+      </div>
+      <div class="ba-label-before">Before</div>
+      <div class="ba-label-after">After</div>
+      <div class="gallery-caption-ba">
+        <strong>Lawn Mowing — Arden Hills</strong>
+        <div class="ba-hint">← Drag to compare →</div>
+      </div>
+    </div>
+
+    <div class="gallery-card">
+      <img src="img/mowing-shoreview-lakefront.jpg" alt="Lawn Mowing — Shoreview" loading="lazy">
+      <div class="gallery-caption"><strong>Lawn Mowing — Shoreview</strong></div>
+    </div>
+    <div class="gallery-card">
+      <img src="img/mowing-arden-hills-2.jpg" alt="Lawn Mowing — Arden Hills" loading="lazy">
+      <div class="gallery-caption"><strong>Lawn Mowing — Arden Hills</strong></div>
+    </div>
+  </div>
+
+  <!-- Snow Removal — item 38: before/after slider; item 43: Snow Removal — Arden Hills -->
+  <div class="gallery-section-label">Snow Removal</div>
+  <div class="gallery-grid">
+
+    <!-- item 38: before/after slider — snow -->
+    <div class="ba-wrap" id="ba-2" aria-label="Before and after: Snow Removal in Arden Hills. Drag slider to compare.">
+      <div class="ba-before-img">
+        <img src="img/snow-arden-hills-1-before.jpg" alt="Before: Snow-covered driveway, Arden Hills" loading="lazy">
+      </div>
+      <div class="ba-after-layer" id="ba-2-after">
+        <img src="img/snow-arden-hills-1.jpg" alt="After: Cleared driveway, Arden Hills" loading="lazy">
+        <div class="ba-line"></div>
+        <div class="ba-handle-circle">◀▶</div>
+      </div>
+      <div class="ba-label-before">Before</div>
+      <div class="ba-label-after">After</div>
+      <div class="gallery-caption-ba">
+        <strong>Snow Removal — Arden Hills</strong>
+        <div class="ba-hint">← Drag to compare →</div>
+      </div>
+    </div>
+
+    <div class="gallery-card">
+      <img src="img/snow-arden-hills-2.jpg" alt="Snow Removal — Arden Hills" loading="lazy">
+      <div class="gallery-caption"><strong>Snow Removal — Arden Hills</strong></div>
+    </div>
+    <div class="gallery-card">
+      <img src="img/snow-arden-hills-3.jpg" alt="Snow Removal — Arden Hills" loading="lazy">
+      <div class="gallery-caption"><strong>Snow Removal — Arden Hills</strong></div>
+    </div>
+  </div>
+</div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- CONTACT -->
+<section id="contact" aria-labelledby="contact-heading">
+<div class="section-wrap">
+  <div class="contact-inner">
+    <div class="contact-info">
+      <div class="section-label">Get In Touch</div>
+      <h2 id="contact-heading">Free Quote</h2>
+      <div class="section-underline"></div>
+      <p class="section-sub">Fill out the form or text us directly. We'll get back to you within 24 hours.</p>
+      <div class="free-quote-badge">✓ Always Free, No Obligation</div>
+      <div class="contact-detail">
+        <div class="contact-detail-icon">📞</div>
+        <div>
+          <strong>Call or Text</strong>
+          <p><a href="tel:3132006083">313-200-6083</a></p>
+        </div>
+      </div>
+      <div class="contact-detail">
+        <div class="contact-detail-icon">⏱️</div>
+        <div>
+          <strong>Response Time</strong>
+          <p>We respond within 24 hours — usually same day.</p>
+        </div>
+      </div>
+      <div class="contact-detail">
+        <div class="contact-detail-icon">📍</div>
+        <div>
+          <strong>Service Area</strong>
+          <p>Arden Hills, Shoreview &amp; North Metro Twin Cities</p>
+        </div>
+      </div>
+      <!-- item 28: payment also in contact sidebar -->
+      <div class="contact-detail">
+        <div class="contact-detail-icon">💳</div>
+        <div>
+          <strong>We Accept</strong>
+          <p>Cash · Venmo · Zelle · Check</p>
+        </div>
+      </div>
+      <!-- item 30: text us button in contact sidebar -->
+      <a href="sms:3132006083&body=Hi%2C%20I%27m%20interested%20in%20a%20quote%20from%204%20Seasons%20Care!" class="btn-text-us" style="width:100%;justify-content:center;margin-top:0.5rem;" aria-label="Text us for a faster reply">💬 Text Us for a Faster Reply</a>
+    </div>
+
+    <div>
+      <div class="free-quote-badge" style="margin-bottom:1.5rem;">🌱 Now Booking Spring 2025 Mowing</div>
+      <div class="form-error-top" id="contact-error"></div>
+      <div class="contact-form" id="contact-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Name <span class="req">*</span></label>
+            <input type="text" id="name" placeholder="Your full name" autocomplete="name" required aria-required="true">
+          </div>
+          <div class="form-group">
+            <label for="email">Email <span class="req">*</span></label>
+            <input type="email" id="email" placeholder="you@email.com" autocomplete="email" required aria-required="true">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone <span class="req">*</span></label>
+          <input type="tel" id="phone" placeholder="(651) 000-0000" autocomplete="tel" required aria-required="true">
+        </div>
+        <div class="form-group">
+          <label for="preferred-contact">Preferred Contact <span class="req">*</span></label>
+          <select id="preferred-contact" required aria-required="true">
+            <option value="">Select one (required)</option>
+            <option value="text">Text</option>
+            <option value="call">Phone Call</option>
+            <option value="email">Email</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="service-select">Service Needed <span class="req">*</span></label>
+          <select id="service-select" required aria-required="true" onchange="handleServiceChange(this.value)">
+            <option value="">Select a service</option>
+            <option value="mowing">Lawn Mowing</option>
+            <option value="leaf-cleanup">Leaf Cleanup</option>
+            <option value="spring-fall-cleanup">Spring / Fall Cleanup</option>
+            <option value="fertilizing">Fertilizing</option>
+            <option value="odd-jobs">Odd Jobs</option>
+            <option value="snow-removal">Snow Removal</option>
+          </select>
+        </div>
+
+        <div class="size-picker" id="size-picker">
+          <div class="form-group">
+            <label>Yard Size — Select to get an estimate</label>
+            <div class="size-grid">
+              <button type="button" class="size-btn" onclick="selectSize(this,'$50–80','Small')" data-min="50" data-max="80">Small<span class="size-label">Under 5k sq ft</span></button>
+              <button type="button" class="size-btn" onclick="selectSize(this,'$60–95','Medium')" data-min="60" data-max="95">Medium<span class="size-label">5k–10k sq ft</span></button>
+              <button type="button" class="size-btn" onclick="selectSize(this,'$75–110','Large')" data-min="75" data-max="110">Large<span class="size-label">10k–15k sq ft</span></button>
+              <button type="button" class="size-btn" onclick="selectSize(this,'$90–130+','XL')" data-min="90" data-max="130">XL<span class="size-label">15k+ sq ft</span></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="snow-tier" id="snow-tier">
+          <div class="form-group">
+            <label>Driveway Size — Select to get an estimate</label>
+            <div class="tier-grid">
+              <button type="button" class="tier-btn" onclick="selectTier(this,'$30–45')">Single<br><small>1-car</small></button>
+              <button type="button" class="tier-btn" onclick="selectTier(this,'$40–65')">Double<br><small>2-car</small></button>
+              <button type="button" class="tier-btn" onclick="selectTier(this,'$55–80')">Long<br><small>Deep drive</small></button>
+              <button type="button" class="tier-btn" onclick="selectTier(this,'$65–100+')">Large<br><small>Curved/big</small></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="addons-section" id="addons-section">
+          <div class="addons-title">Add-Ons (Optional)</div>
+          <div class="addon-item" onclick="toggleAddon(this)" data-price="15">
+            <div class="addon-left"><div class="addon-cb" aria-hidden="true">✓</div><span class="addon-name">Edging &amp; Trimming</span></div>
+            <span class="addon-price">+$15</span>
+          </div>
+          <div class="addon-item" onclick="toggleAddon(this)" data-price="20">
+            <div class="addon-left"><div class="addon-cb" aria-hidden="true">✓</div><span class="addon-name">Clipping Cleanup / Blowout</span></div>
+            <span class="addon-price">+$20</span>
+          </div>
+        </div>
+
+        <div class="estimate-box" id="estimate-box" aria-live="polite">
+          <div class="estimate-label">Your Estimate</div>
+          <div class="estimate-range" id="estimate-range">—</div>
+          <div class="estimate-note">Final price confirmed after we see the property. No surprises.</div>
+        </div>
+
+        <div class="form-group">
+          <label for="address">Property Address</label>
+          <input type="text" id="address" placeholder="Street address (helps us quote accurately)" autocomplete="street-address">
+        </div>
+        <div class="form-group">
+          <label for="message">Anything Else?</label>
+          <textarea id="message" placeholder="Details about your property, specific requests, questions..."></textarea>
+        </div>
+
+        <button class="btn-primary" id="submit-btn" onclick="submitContactForm()" style="width:100%;" aria-label="Submit quote request">
+          Send My Quote Request
+        </button>
+      </div>
+
+      <div class="success-msg" id="contact-success">
+        <h3>Got it — we'll be in touch! 🙌</h3>
+        <p>Expect to hear from us within 24 hours. Thanks for reaching out.</p>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-brand">4 <span>Seasons</span> Care</div>
+  <div class="footer-links">
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+    <a href="#faq">FAQ</a>
+  </div>
+  <div class="footer-phone">
+    <a href="tel:3132006083" aria-label="Call 4 Seasons Care">📞 313-200-6083</a>
+  </div>
+  <div style="width:100%;text-align:center;font-size:0.72rem;color:var(--muted);padding-top:0.5rem;">
+    © 2025 4 Seasons Care · Arden Hills &amp; Shoreview, MN
+  </div>
+</footer>
+
+<!-- FLOATING BUTTONS -->
+<a href="#contact" class="floating-contact" aria-label="Get a free quote">Get a Quote</a>
+<button class="back-to-top" id="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">↑ Top</button>
+
+<script>
+// ============================================================
+// item 50: PAGE LOADER
+// ============================================================
+window.addEventListener('load', function() {
+  window.scrollTo(0, 0);
+  setTimeout(function() {
+    var loader = document.getElementById('page-loader');
+    if (loader) loader.classList.add('hidden');
+  }, 600);
+});
+
+// ============================================================
+// MOBILE MENU
+// ============================================================
+var hamburgerBtn = document.getElementById('hamburger-btn');
+var mobileMenu  = document.getElementById('mobile-menu');
+var mobileClose = document.getElementById('mobile-close-btn');
+
+function openMenu()  { mobileMenu.classList.add('open'); hamburgerBtn.setAttribute('aria-expanded','true'); document.body.style.overflow='hidden'; }
+function closeMenu() { mobileMenu.classList.remove('open'); hamburgerBtn.setAttribute('aria-expanded','false'); document.body.style.overflow=''; }
+
+hamburgerBtn.addEventListener('click', openMenu);
+mobileClose.addEventListener('click', closeMenu);
+document.querySelectorAll('.mobile-nav-link').forEach(function(l){ l.addEventListener('click', closeMenu); });
+document.addEventListener('keydown', function(e){
+  if (e.key==='Escape'){
+    if (mobileMenu.classList.contains('open')) closeMenu();
+    if (document.getElementById('review-modal').classList.contains('open')) closeReviewModal();
+  }
+});
+
+// ============================================================
+// BACK TO TOP
+// ============================================================
+var heroH  = (document.querySelector('.hero-wrapper')||{}).offsetHeight || 500;
+var backBtn = document.getElementById('back-to-top');
+window.addEventListener('scroll', function(){ backBtn.classList.toggle('visible', window.scrollY > heroH); });
+
+// ============================================================
+// ANNOUNCE BAR
+// ============================================================
+document.getElementById('close-bar-btn').addEventListener('click', function(){
+  document.getElementById('announce-bar').style.display='none';
+});
+
+// ============================================================
+// FAQ
+// ============================================================
+function toggleFaq(btn){
+  var isOpen = btn.classList.contains('open');
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.classList.remove('open'); q.setAttribute('aria-expanded','false');
+    q.nextElementSibling.classList.remove('open');
+  });
+  if (!isOpen){ btn.classList.add('open'); btn.setAttribute('aria-expanded','true'); btn.nextElementSibling.classList.add('open'); }
+}
+
+// ============================================================
+// item 49: SERVICE CARD — select + UTM
+// ============================================================
+function selectServiceAndScroll(serviceVal, e){
+  e.preventDefault();
+  document.getElementById('service-select').value = serviceVal;
+  handleServiceChange(serviceVal);
+  document.getElementById('contact').scrollIntoView({behavior:'smooth'});
+  try {
+    var u = new URL(window.location.href);
+    u.searchParams.set('utm_source','site');
+    u.searchParams.set('utm_medium','service_card');
+    u.searchParams.set('utm_campaign', serviceVal.replace(/-/g,'_'));
+    history.replaceState(null,'',u.toString());
+  } catch(err){}
+}
+
+// ============================================================
+// ESTIMATE LOGIC
+// ============================================================
+var selectedAddonTotal=0, baseMin=0, baseMax=0;
+
+function handleServiceChange(val){
+  document.getElementById('size-picker').classList.remove('active');
+  document.getElementById('snow-tier').classList.remove('active');
+  document.getElementById('addons-section').classList.remove('active');
+  document.getElementById('estimate-box').classList.remove('active');
+  document.querySelectorAll('.size-btn,.tier-btn').forEach(function(b){b.classList.remove('selected');});
+  document.querySelectorAll('.addon-item').forEach(function(a){a.classList.remove('checked');});
+  selectedAddonTotal=0; baseMin=0; baseMax=0;
+  if(val==='mowing'){ document.getElementById('size-picker').classList.add('active'); document.getElementById('addons-section').classList.add('active'); }
+  else if(val==='snow-removal'){ document.getElementById('snow-tier').classList.add('active'); }
+}
+
+function selectSize(btn,label,name){
+  document.querySelectorAll('.size-btn').forEach(function(b){b.classList.remove('selected');});
+  btn.classList.add('selected');
+  baseMin=parseInt(btn.dataset.min); baseMax=parseInt(btn.dataset.max);
+  updateEstimate(); document.getElementById('estimate-box').classList.add('active');
+}
+
+function selectTier(btn,label){
+  document.querySelectorAll('.tier-btn').forEach(function(b){b.classList.remove('selected');});
+  btn.classList.add('selected');
+  document.getElementById('estimate-range').textContent=label;
+  document.getElementById('estimate-box').classList.add('active');
+}
+
+function toggleAddon(item){
+  var price=parseInt(item.dataset.price);
+  item.classList.toggle('checked');
+  if(item.classList.contains('checked')){ selectedAddonTotal+=price; item.querySelector('.addon-cb').textContent='✓'; }
+  else { selectedAddonTotal-=price; item.querySelector('.addon-cb').textContent=''; }
+  if(baseMin>0) updateEstimate();
+}
+
+function updateEstimate(){
+  document.getElementById('estimate-range').textContent='$'+(baseMin+selectedAddonTotal)+'–'+(baseMax+selectedAddonTotal);
+}
+
+// ============================================================
+// FORM VALIDATION
+// ============================================================
+var formDirty=false;
+['name','email','phone','preferred-contact','service-select','address','message'].forEach(function(id){
+  var el=document.getElementById(id);
+  if(el) el.addEventListener('input',function(){formDirty=true;});
+});
+window.addEventListener('beforeunload',function(e){
+  if(formDirty && !document.getElementById('contact-success').classList.contains('active')){
+    e.preventDefault(); e.returnValue='';
+  }
+});
+
+function validateEmail(e){ return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e); }
+function validatePhone(p){ return p.replace(/\D/g,'').length>=10; }
+
+function showContactError(msg){
+  var el=document.getElementById('contact-error');
+  el.textContent=msg; el.classList.add('active');
+  el.scrollIntoView({behavior:'smooth',block:'center'});
+}
+function clearContactError(){
+  var el=document.getElementById('contact-error');
+  el.textContent=''; el.classList.remove('active');
+}
+
+function submitContactForm(){
+  clearContactError();
+  var name=document.getElementById('name').value.trim();
+  var email=document.getElementById('email').value.trim();
+  var phone=document.getElementById('phone').value.trim();
+  var contact=document.getElementById('preferred-contact').value;
+  var service=document.getElementById('service-select').value;
+  var errors=[];
+  if(!name) errors.push('Name is required.');
+  if(!email||!validateEmail(email)) errors.push('A valid email address is required.');
+  if(!phone||!validatePhone(phone)) errors.push('A valid phone number (at least 10 digits) is required.');
+  if(!contact) errors.push('Please select your preferred contact method.');
+  if(!service) errors.push('Please select a service.');
+  if(errors.length>0){ showContactError(errors.join(' ')); return; }
+
+  var btn=document.getElementById('submit-btn');
+  btn.disabled=true; btn.style.opacity='0.5'; btn.style.cursor='not-allowed'; btn.textContent='Sending...';
+
+  emailjs.send('SERVICE_ID','TEMPLATE_ID',{
+    from_name:name, reply_to:email, phone:phone, preferred_contact:contact, service:service,
+    address:document.getElementById('address').value.trim(),
+    message:document.getElementById('message').value.trim()
+  }).then(function(){
+    formDirty=false;
+    document.getElementById('contact-form').style.display='none';
+    document.getElementById('contact-success').classList.add('active');
+  },function(error){
+    btn.disabled=false; btn.style.opacity=''; btn.style.cursor=''; btn.textContent='Send My Quote Request';
+    showContactError('Something went wrong: '+(error.text||'Please try again or text us at 313-200-6083.'));
+  });
+}
+
+// ============================================================
+// REVIEW MODAL
+// ============================================================
+function closeReviewModal(){
+  document.getElementById('review-modal').classList.remove('open');
+  document.getElementById('review-success').style.display='none';
+  document.getElementById('review-form').style.display='';
+  document.getElementById('review-error').classList.remove('active');
+}
+
+function submitReview(){
+  var name=document.getElementById('review-name').value.trim();
+  var stars=document.getElementById('review-stars').value;
+  var text=document.getElementById('review-text').value.trim();
+  var errEl=document.getElementById('review-error');
+  errEl.classList.remove('active');
+  if(!name||!stars||!text){ errEl.textContent='Please fill out all fields before submitting.'; errEl.classList.add('active'); return; }
+  var btn=document.getElementById('review-submit-btn');
+  btn.disabled=true; btn.style.opacity='0.5'; btn.textContent='Submitting...';
+  emailjs.send('SERVICE_ID','REVIEW_TEMPLATE_ID',{reviewer_name:name,stars:stars,review_text:text})
+    .then(function(){
+      document.getElementById('review-form').style.display='none';
+      document.getElementById('review-success').style.display='block';
+      setTimeout(closeReviewModal,4000);
+    },function(error){
+      btn.disabled=false; btn.style.opacity=''; btn.textContent='Submit Review';
+      errEl.textContent='Submission failed: '+(error.text||'Please try again.'); errEl.classList.add('active');
+    });
+}
+
+// ============================================================
+// item 38: BEFORE/AFTER SLIDERS
+// ============================================================
+function initSlider(wrapId){
+  var wrap    = document.getElementById(wrapId);
+  var afterEl = document.getElementById(wrapId+'-after');
+  if(!wrap||!afterEl) return;
+  var dragging = false;
+
+  function setPos(pct){
+    pct = Math.max(3, Math.min(97, pct));
+    afterEl.style.width = pct + '%';
+  }
+  function pctFromX(clientX){
+    var r = wrap.getBoundingClientRect();
+    return ((clientX - r.left) / r.width) * 100;
+  }
+
+  wrap.addEventListener('mousedown', function(e){ dragging=true; setPos(pctFromX(e.clientX)); e.preventDefault(); });
+  window.addEventListener('mousemove', function(e){ if(dragging) setPos(pctFromX(e.clientX)); });
+  window.addEventListener('mouseup',   function(){ dragging=false; });
+  wrap.addEventListener('touchstart',  function(e){ dragging=true; setPos(pctFromX(e.touches[0].clientX)); }, {passive:true});
+  window.addEventListener('touchmove', function(e){ if(dragging) setPos(pctFromX(e.touches[0].clientX)); }, {passive:true});
+  window.addEventListener('touchend',  function(){ dragging=false; });
+}
+initSlider('ba-1');
+initSlider('ba-2');
+
+// ============================================================
+// FADE IN ON SCROLL
+// ============================================================
+var fadeEls = document.querySelectorAll('.fade-in');
+var obs = new IntersectionObserver(function(entries){
+  entries.forEach(function(entry){
+    if(entry.isIntersecting){ entry.target.classList.add('visible'); obs.unobserve(entry.target); }
+  });
+},{threshold:0.1});
+fadeEls.forEach(function(el){ obs.observe(el); });
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script>emailjs.init('YOUR_PUBLIC_KEY');</script>
+
+</body>
+</html>
